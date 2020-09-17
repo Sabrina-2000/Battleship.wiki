@@ -35,6 +35,43 @@ Flow Chart
 ![flow chart](https://user-images.githubusercontent.com/71062682/93450478-9b5f7380-f908-11ea-8657-749f47554a2c.png)
 
 # **User Interface**
+Below are the explanation of the user interface
+
+![MainPage](https://user-images.githubusercontent.com/71063100/93476462-682edb80-f92c-11ea-9e43-6922c0ce6af2.png)
+
+**Start Button**: Click this button to play the game.
+
+
+![FirstPage](https://user-images.githubusercontent.com/71063100/93479249-ab8a4980-f92e-11ea-954e-5c6b348da435.png)
+
+**A - Play Button** : Click this button to start the game.
+
+**B - Mute Button** : Click this button to mute the game.
+
+
+![SecondPage](https://user-images.githubusercontent.com/71063100/93480374-f22c7380-f92f-11ea-8f2a-e8642cff5135.png)
+
+**Instruction Window** : This small window will play a short video of the instruction for this game.
+
+
+![ThirdPage](https://user-images.githubusercontent.com/71063100/93481593-4dab3100-f931-11ea-95d3-de2607c6ac45.png)
+
+**A - Home Button** : Click this button back to the home page.
+
+**B - Ship Arena** : This area is designed for user to place the formation of ships to battle. User can rotate and place the ships freely within the arena.
+
+**C - Shuffle Button** : Shuffle the formation of ships.
+
+**D - Shoot Button** : Shoot the rocket to the opponent's side. 
+
+**E - Start Button** : Start the game with the opponent.
+
+
+![FinalPage](https://user-images.githubusercontent.com/71063100/93482651-87306c00-f932-11ea-976f-e3c4e0b4cdbe.png)
+
+**A - Restart Button** : Restart the game.
+
+**B - Exit Button** : Exit the game.
 
 # **Gameplay**
 
