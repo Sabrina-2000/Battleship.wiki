@@ -22,7 +22,8 @@ Computer turn
 ![player turn](https://user-images.githubusercontent.com/71062682/93442783-b202cc00-f902-11ea-8426-b3a3ab2b02e2.png)
 Player turn
 
-
+![game end](https://user-images.githubusercontent.com/71062682/93443132-ca72e680-f902-11ea-9026-8a42994101d7.png)
+Game end
 
 # **User Interface**
 
