@@ -13,6 +13,10 @@ Battleship is a war-themed board game played between two players where the ships
 ![main menu](https://user-images.githubusercontent.com/71062682/93440085-e033dc00-f901-11ea-9055-442e6f2eaf24.png)
 Main Menu of the Battleship game
 
+![positioning ships](https://user-images.githubusercontent.com/71062682/93441480-589a9d00-f902-11ea-85ac-f63a6a901e4d.png)
+Player positioning the ships
+
+
 
 # **User Interface**
 
