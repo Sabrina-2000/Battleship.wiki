@@ -19,6 +19,9 @@ Player positioning the ships
 ![computer turn](https://user-images.githubusercontent.com/71062682/93442447-9992b180-f902-11ea-987c-61cff217f902.png)
 Computer turn
 
+![player turn](https://user-images.githubusercontent.com/71062682/93442783-b202cc00-f902-11ea-8426-b3a3ab2b02e2.png)
+Player turn
+
 
 
 # **User Interface**
