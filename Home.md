@@ -7,6 +7,7 @@
 **Game Title:** Battleship
 
 # **Overview of the gameplay**
+Battleship is a war-themed board game played between two players where the ships of both players are marked and hidden from each other. Both players take turns calling the shots at each other's ships which serve the main objective of the game of knocking down the ships of the opponent.
 
 # **Game screens and flow**
 
