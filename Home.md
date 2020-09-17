@@ -16,6 +16,9 @@ Main Menu of the Battleship game
 ![positioning ships](https://user-images.githubusercontent.com/71062682/93441480-589a9d00-f902-11ea-85ac-f63a6a901e4d.png)
 Player positioning the ships
 
+![computer turn](https://user-images.githubusercontent.com/71062682/93442447-9992b180-f902-11ea-987c-61cff217f902.png)
+Computer turn
+
 
 
 # **User Interface**
