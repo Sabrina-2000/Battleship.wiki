@@ -30,6 +30,10 @@ Game end
 
 ![game end](https://user-images.githubusercontent.com/71062682/93443132-ca72e680-f902-11ea-9026-8a42994101d7.png)
 
+Game Screen Flow
+
+![gameflowscreen](https://user-images.githubusercontent.com/71062682/93710226-83415b80-fb77-11ea-9d0a-013ecf6a9e73.png)
+
 Flow Chart
 
 ![flow chart](https://user-images.githubusercontent.com/71062682/93450478-9b5f7380-f908-11ea-8657-749f47554a2c.png)
