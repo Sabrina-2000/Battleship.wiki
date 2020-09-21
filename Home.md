@@ -87,18 +87,18 @@ Below are the explanation of the user interface
 7)	Player wins when all their opponents ships are been destroyed 
 
 # **Assets**
-•	Background music 
-•	Sound of firing cannonball 
-•	Sound of hitting a target
-•	Sound of ship destroy 
-•	Sound of wrong target
-•	Victory music
-•	Defeat music
-•	Images of different ships 
-•	Fire button image 
-•	Image for the board grid 
-•	Background image
-•	Loading screen 
-•	Result screen
+* •	Background music 
+* •	Sound of firing cannonball 
+* •	Sound of hitting a target
+* •	Sound of ship destroy 
+* •	Sound of wrong target
+* •	Victory music
+* •	Defeat music
+* •	Images of different ships 
+* •	Fire button image 
+* •	Image for the board grid 
+* •	Background image
+* •	Loading screen 
+* •	Result screen
 
 
