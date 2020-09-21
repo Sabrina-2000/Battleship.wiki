@@ -78,6 +78,13 @@ Below are the explanation of the user interface
 **B - Exit Button** : Exit the game.
 
 # **Gameplay**
+1)	The arrangement of the ship must not overlap each other on the board
+2)	The players can only choose one tile at a time alternately 
+3)	The player can only make one guest or action at a time alternately 
+4)	The players can’t choose the same tile twice
+5)	If the opponents ship is hit a part of the ship will be shown 
+6)	If the player misses the target a splash sound will be heard
+7)	Player wins when all their opponents ships are been destroyed 
 
 # **Assets**
 
