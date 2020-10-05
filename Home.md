@@ -2,6 +2,7 @@
 **Team Members:**
 1. Wee Chien (100086343)
 - Currently a degree final year student taking computer science who is majoring in IoT (Internet of Things) in Swinburne Sarawak
+- Where my interest are eat good food, watch nice movies, playing games, hanging out with friends and making new friends all around the world 
 <img src="https://user-images.githubusercontent.com/71063543/95034852-b64a2a00-06f5-11eb-8f85-dbc93d1c5697.PNG" width="350" height="350">
 
 ***
