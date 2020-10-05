@@ -1,6 +1,7 @@
 # **Team and Title Details**
 **Team Members:**
 1. Wee Chien (100086343)
+- Currently a final year student who is majoring in IoT (Internet of Things) in Swinburne Sarawak 
 2. Lau Young Kang (100085104)
 3. Sabrina Tan Zing Tong (101217063)
 
