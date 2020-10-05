@@ -6,9 +6,8 @@
 
 2. Lau Young Kang (100085104)
 3. Sabrina Tan Zing Tong (101217063)
-- Currently a degree second year student taking computer science who is majoring in Software Development in Swinburne Sarawak
 
-![image](https://user-images.githubusercontent.com/71062682/95037402-78e99a80-06fd-11eb-9a8b-0f129e2b1f92.png)
+![image](https://user-images.githubusercontent.com/71062682/95037402-78e99a80-06fd-11eb-9a8b-0f129e2b1f92.png) - Currently a degree second year student taking computer science who is majoring in Software Development in Swinburne Sarawak
 
 **Game Title:** Battleship
 
