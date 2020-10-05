@@ -4,13 +4,22 @@
 - Currently a degree final year student taking computer science who is majoring in IoT (Internet of Things) in Swinburne Sarawak
 <img src="https://user-images.githubusercontent.com/71063543/95034852-b64a2a00-06f5-11eb-8f85-dbc93d1c5697.PNG" width="350" height="350">
 
+***
+
 2. Lau Young Kang (100085104)
+- Currently a degree final year student taking Robotics and Mechatronics Engineering in Swinburne Sarawak
+![WhatsApp Image 2019-05-29 at 1 48 18 PM](https://user-images.githubusercontent.com/71063100/95044328-bd7f3100-0711-11eb-8a3d-bee94d10d25c.jpeg)
+
+***
+
 3. Sabrina Tan Zing Tong (101217063)
 - Currently a degree second year student taking computer science who is majoring in Software Development in Swinburne Sarawak
 
 ![image](https://user-images.githubusercontent.com/71062682/95037402-78e99a80-06fd-11eb-9a8b-0f129e2b1f92.png) 
 
-**Game Title:** Battleship
+***
+
+# **Game Title:** Battleship
 
 # **Overview of the gameplay**
 Battleship is a war-themed board game played between two players where the ships of both players are marked and hidden from each other. Both players take turns calling the shots at each other's ships which serve the main objective of the game of knocking down the ships of the opponent.
