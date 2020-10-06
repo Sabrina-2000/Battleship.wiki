@@ -9,6 +9,7 @@
 
 2. Lau Young Kang (100085104)
 - Currently a degree final year student taking Robotics and Mechatronics Engineering in Swinburne Sarawak
+- My interest is play basketball, watch Netflix and brew coffee.
 <img src="https://user-images.githubusercontent.com/71063100/95044328-bd7f3100-0711-11eb-8a3d-bee94d10d25c.jpeg" width="350" height="350">
 
 ***
